@@ -1,10 +1,11 @@
 source "https://rubygems.org"
 
-ruby "3.4.9"
+# The managed Pages builder uses Ruby 3.3.4; allow local 3.3 patch updates.
+ruby ">= 3.3.4", "< 3.4"
 
 # this site is built on github-pages
 group :jekyll_plugins do
-  gem "github-pages"
+  gem "github-pages", "= 232"
 end
 
 #
